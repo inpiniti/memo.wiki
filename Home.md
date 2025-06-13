@@ -22,3 +22,8 @@
    - codeToText(codeId, code) // 공통코드
    - mtrModelList() // 모델
    - modelToText(code) // 모델
+
+### useCode
+   - const CODE = useCode()
+   - CODE.location('json').codeId('BARGBN')
+   - CODE.location('init').type('commonCode').codeId('C31076')
