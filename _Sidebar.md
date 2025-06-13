@@ -6,4 +6,4 @@
    - [불가사유등록](https://github.com/inpiniti/memo/wiki/%EB%B6%88%EA%B0%80%EC%82%AC%EC%9C%A0%EB%93%B1%EB%A1%9D)
 4. [메시지](https://github.com/inpiniti/memo/wiki/%EB%A9%94%EC%8B%9C%EC%A7%80)
 # 자율안전점검
-1. [수신]()
+1. [수신데이터](https://github.com/inpiniti/memo/wiki/%EC%88%98%EC%8B%A0-%EB%8D%B0%EC%9D%B4%ED%84%B0)
